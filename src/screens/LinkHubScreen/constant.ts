@@ -1,9 +1,11 @@
 export const DOMAINS = [
   'app.tidlor.com',
-  'www.prakantidloh.com',
   'www.tidlor.com',
   'staging-site-tidlor-website.tidlor.com',
+  'www.prakantidloh.com',
+  'staging-site-prakantidloh-website.prakantidloh.com',
 ]
+
 export const PATHS = [
   '',
   '/main',
