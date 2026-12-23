@@ -1,0 +1,1 @@
+import{A as e,O as t,k as n,m as r,n as i,t as a}from"./index-Dv3fy22t.js";var o=e(n()),s=t(),c=()=>{o.useEffect(()=>{document.title=a.HOME.title},[]);let{width:e}=r();return s.jsx(`div`,{children:s.jsx(i,{variant:`h4`,sx:{mb:e<=600?2:4},children:`Home`})})};export{c as default};
