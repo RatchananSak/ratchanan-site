@@ -8,39 +8,31 @@
     "preview": "vite preview",
     "deploy": "gh-pages -d build"
   },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
   "dependencies": {
     "@emotion/react": "~11.14.0",
     "@emotion/styled": "~11.14.0",
     "@fontsource/roboto": "~5.0.8",
     "@mui/icons-material": "~7.0.0",
     "@mui/material": "~7.0.0",
-    "@testing-library/jest-dom": "~6.6.2",
-    "@testing-library/react": "~16.3.0",
-    "@testing-library/user-event": "~14.5.2",
     "@types/react": "19.2.3",
     "@types/react-dom": "19.2.3",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "react-router-dom": "^7.5.0",
+    "react-router-dom": "7.18.8",
     "typescript": "~5.9.3",
     "web-vitals": "~4.2.4"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.4.0",
-    "eslint-plugin-react-hooks": "^5.2.0",
     "gh-pages": "^6.1.1",
     "vite": "^8.4.5"
+  },
+  "resolutions": {
+    "node-gyp": "13.2.0",
+    "@babel/runtime": "7.29.20",
+    "yaml": "1.10.3",
+    "micromatch/picomatch": "2.3.2",
+    "semver@^6.0.0": "6.3.2",
+    "semver@^7.3.5": "7.8.6"
   }
 }
